@@ -335,7 +335,7 @@ footer{background:#141110;color:#9b908b;font-size:13px;padding:30px 0;text-align
   <div class="wrap">
     <div class="eyebrow">No Instagram</div>
     <h2><span class="l">Acompanhe o dia a dia</span> <span class="l">no consultório.</span></h2>
-    <div class="igcard reveal">
+    <div class="igcard">
       <div class="ighead">
         <div class="igav"><img src="img/hero.jpg" alt="Dra. Aline Mota"></div>
         <div class="igmeta"><b>dra_alinebiomedica</b><div class="st"><strong>416</strong> posts · <strong>7.426</strong> seguidores</div><p>Aline Santos Mota · Harmonização Facial<br>CRBM 10572 · Evidenciando sua beleza de forma natural</p></div>
@@ -405,7 +405,7 @@ document.querySelectorAll('.wpp').forEach(function(a){
 <script>
 {
 const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:0,rootMargin:'0px 0px 12% 0px'});
-document.querySelectorAll('.dores .q,section h2,section .lead,.card,.ba,.step,.sobre img,.sobre blockquote,.espaco .grid>div,.faq details,.local .info,.local iframe,.cta .btn').forEach((el,i)=>{el.classList.add('reveal');el.style.transitionDelay=((i%3)*60)+'ms';io.observe(el)});
+document.querySelectorAll('.dores .q,section h2,section .lead,.card,.ba,.step,.sobre img,.sobre blockquote,.espaco .grid>div,.igcard,.faq details,.local .info,.local iframe,.cta .btn').forEach((el,i)=>{el.classList.add('reveal');el.style.transitionDelay=((i%3)*60)+'ms';io.observe(el)});
 document.querySelectorAll('.ba').forEach(f=>{const c=f.querySelector('.cmp'),r=f.querySelector('input');r.addEventListener('input',()=>c.style.setProperty('--p',r.value+'%'))});
 const cio=new IntersectionObserver((es)=>{es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,to=+el.dataset.to,dur=2600,delay=Math.max(0,2600-performance.now());setTimeout(()=>{const t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/dur),v=1-Math.pow(1-k,3);el.textContent=Math.round(v*to);if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)},delay);cio.unobserve(el)})});
 document.querySelectorAll('.count').forEach(el=>{el.textContent='0';cio.observe(el)});
