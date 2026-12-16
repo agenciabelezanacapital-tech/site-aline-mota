@@ -131,6 +131,7 @@ footer{background:#141110;color:#9b908b;font-size:13px;padding:30px 0;text-align
 .hero .photo img{animation:kb 18s ease-in-out infinite alternate}
 @keyframes kb{from{transform:scale(1)}to{transform:scale(1.06)}}
 .hero .photo{overflow:hidden;border-radius:220px 220px 20px 20px}
+.hero .photo img{animation:none}
 .hero .badge{animation:float 4s ease-in-out infinite;z-index:2}
 @keyframes float{50%{transform:translateY(-8px)}}
 .hero h1 em{display:block;background:linear-gradient(90deg,var(--peach-d),#E9A88F,var(--peach-d));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite}
@@ -159,7 +160,26 @@ footer{background:#141110;color:#9b908b;font-size:13px;padding:30px 0;text-align
 .espaco img:hover{transform:scale(1.06)}
 .mcta{display:none}
 @media(max-width:860px){.mcta{display:block;position:fixed;left:14px;right:84px;bottom:18px;z-index:59;background:var(--ink);color:#fff;text-align:center;padding:17px 12px;border-radius:40px;font-weight:500;font-size:15px;box-shadow:0 10px 26px rgba(0,0,0,.25);transform:translateY(120px);transition:transform .4s}.mcta.on{transform:none}footer{padding-bottom:100px}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* intro hero */
+.hero .eyebrow,.hero h1 .l,.hero p,.hero .btn,.hero .meta>div{opacity:0;transform:translateY(24px);animation:up 1.3s cubic-bezier(.16,.8,.24,1) forwards}
+.hero .eyebrow{animation-delay:.2s}
+.hero h1 .l:nth-child(1){animation-delay:.5s}
+.hero h1 .l:nth-child(2){animation-delay:1s}
+.hero p{animation-delay:1.5s}
+.hero .btn{animation-delay:1.9s}
+.hero .meta>div:nth-child(1){animation-delay:2.3s}
+.hero .meta>div:nth-child(2){animation-delay:2.6s}
+.hero .meta>div:nth-child(3){animation-delay:2.9s}
+@keyframes up{to{opacity:1;transform:none}}
+.hero .photo{clip-path:inset(100% 0 0 0 round 220px 220px 20px 20px);animation:wipe 2.2s cubic-bezier(.65,0,.25,1) .4s forwards}
+@keyframes wipe{to{clip-path:inset(0 0 0 0 round 220px 220px 20px 20px)}}
+.hero .photo img{transform:scale(1.18);animation:zoomin 3.2s cubic-bezier(.16,.8,.24,1) .4s forwards,kb 22s ease-in-out 3.6s infinite alternate}
+@keyframes zoomin{to{transform:scale(1)}}
+.hero .badge{opacity:0;animation:badge 1.2s cubic-bezier(.16,.8,.24,1) 3.2s forwards,float 5s ease-in-out 4.4s infinite}
+@keyframes badge{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.reveal{transition-duration:1.2s}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.hero *{opacity:1!important;transform:none!important}.hero .photo{clip-path:none!important}}
 </style>
 </head>
 <body>
@@ -341,7 +361,7 @@ document.querySelectorAll('.wpp').forEach(function(a){
 const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
 document.querySelectorAll('.dores .q,section h2,section .lead,.card,.ba,.step,.sobre img,.sobre blockquote,.espaco .grid>div,.faq details,.local .info,.local iframe,.cta .btn').forEach((el,i)=>{el.classList.add('reveal');el.style.transitionDelay=((i%3)*90)+'ms';io.observe(el)});
 document.querySelectorAll('.ba').forEach(f=>{const c=f.querySelector('.cmp'),r=f.querySelector('input');r.addEventListener('input',()=>c.style.setProperty('--p',r.value+'%'))});
-const cio=new IntersectionObserver((es)=>{es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,to=+el.dataset.to;let n=0;const t=setInterval(()=>{n++;el.textContent=n;if(n>=to)clearInterval(t)},70);cio.unobserve(el)})});
+const cio=new IntersectionObserver((es)=>{es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,to=+el.dataset.to,dur=2600,delay=Math.max(0,2600-performance.now());setTimeout(()=>{const t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/dur),v=1-Math.pow(1-k,3);el.textContent=Math.round(v*to);if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)},delay);cio.unobserve(el)})});
 document.querySelectorAll('.count').forEach(el=>{el.textContent='0';cio.observe(el)});
 const m=document.querySelector('.mcta'),hero=document.querySelector('.hero');
 const mio=new IntersectionObserver(([e])=>m.classList.toggle('on',!e.isIntersecting));mio.observe(hero);
