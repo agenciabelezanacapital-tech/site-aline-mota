@@ -182,24 +182,39 @@ footer{background:#141110;color:#9b908b;font-size:13px;padding:30px 0;text-align
 
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.hero *{opacity:1!important;transform:none!important}.hero .frame{clip-path:none!important}}
 
+
 .ig{background:var(--cream)}
-.igcard{max-width:760px;margin:36px auto 0;background:#fff;border-radius:22px;padding:26px;box-shadow:0 20px 50px -30px rgba(30,27,26,.35)}
-.ighead{display:flex;align-items:center;gap:20px}
-.igav{flex:0 0 auto;width:86px;height:86px;border-radius:50%;padding:3px;background:conic-gradient(from 200deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5,#feda75)}
-.igav img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 20%;border:3px solid #fff}
-.igmeta b{font-size:17px;font-weight:600;display:block}
-.igmeta .st{font-size:14px;color:#555;margin:4px 0 6px}.igmeta .st strong{color:var(--ink)}
-.igmeta p{font-size:13.5px;line-height:1.5;color:#444;margin:0}
-.igfollow{margin-left:auto;align-self:flex-start;background:#4f5bd5;color:#fff;border-radius:10px;padding:9px 18px;font-size:14px;font-weight:600;white-space:nowrap}
-.igfollow:hover{background:#3a46c4}
-.igtabs{display:flex;justify-content:center;gap:8px;border-top:1px solid #eee;margin:22px -26px 0;padding-top:10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);font-weight:600}
-.iggrid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin:10px -26px -26px;border-radius:0 0 22px 22px;overflow:hidden}
-.iggrid button{position:relative;border:0;padding:0;cursor:pointer;aspect-ratio:3/4;overflow:hidden;background:#ddd}
+.phone{max-width:400px;margin:36px auto 0;background:#fff;border-radius:38px;border:10px solid var(--ink);box-shadow:0 30px 70px -30px rgba(30,27,26,.5);overflow:hidden;color:#111;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.pbar{display:flex;align-items:center;justify-content:space-between;padding:14px 16px 8px;font-weight:700;font-size:17px}
+.pbar span{display:flex;align-items:center;gap:4px}
+.pbar svg{width:24px;height:24px;stroke:#111;fill:none;stroke-width:1.8}
+.vbadge{width:15px!important;height:15px!important;fill:#0095f6!important;stroke:none!important}
+.prow{display:flex;align-items:center;gap:22px;padding:6px 16px}
+.pav{width:84px;height:84px;border-radius:50%;padding:3px;background:conic-gradient(from 200deg,#f9ce34,#ee2a7b,#6228d7,#f9ce34);flex:0 0 auto}
+.pav img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 20%;border:3px solid #fff}
+.pst{display:flex;flex:1;justify-content:space-around;text-align:center;font-size:13px;line-height:1.25}
+.pst b{display:block;font-size:16px}
+.pbio{padding:8px 16px 0;font-size:13.5px;line-height:1.4}
+.pbio b{display:block}.pbio .cat{color:#737373}
+.pbio a{color:#00376b;font-weight:600}
+.pbtn{display:flex;gap:6px;padding:12px 16px 4px}
+.pbtn a{flex:1;text-align:center;border-radius:8px;padding:7px 0;font-size:13.5px;font-weight:600;background:#efefef;color:#111}
+.pbtn a.f{background:#0095f6;color:#fff}
+.phl{display:flex;gap:14px;padding:14px 16px 6px;overflow-x:auto;scrollbar-width:none}
+.phl a{text-align:center;font-size:11.5px;color:#111;flex:0 0 auto}
+.phl i{display:block;width:62px;height:62px;border-radius:50%;border:1px solid #dbdbdb;padding:3px;margin-bottom:4px}
+.phl img{width:100%;height:100%;border-radius:50%;object-fit:cover;background:#f6efe9}
+.ptab{display:flex;border-top:1px solid #dbdbdb;margin-top:8px}
+.ptab div{flex:1;display:flex;justify-content:center;padding:10px 0;border-top:1.5px solid transparent;margin-top:-1px}
+.ptab div.on{border-color:#111}
+.ptab svg{width:22px;height:22px;stroke:#111;fill:none;stroke-width:1.8;opacity:.45}.ptab .on svg{opacity:1}
+.iggrid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.iggrid button{position:relative;border:0;padding:0;cursor:pointer;aspect-ratio:9/16;overflow:hidden;background:#ddd}
 .iggrid img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
-.iggrid button:hover img{transform:scale(1.06)}
-.iggrid button::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,0);transition:.3s}
-.iggrid button:hover::after{background:rgba(0,0,0,.18)}
-.iggrid svg{position:absolute;top:10px;right:10px;width:22px;height:22px;fill:#fff;filter:drop-shadow(0 1px 3px rgba(0,0,0,.5));z-index:1}
+.iggrid button:hover img{transform:scale(1.05)}
+.iggrid .v{position:absolute;left:6px;bottom:6px;color:#fff;font-size:12px;font-weight:600;display:flex;align-items:center;gap:4px;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.iggrid .v svg{width:14px;height:14px;fill:#fff}
+.pmore{display:block;text-align:center;padding:14px;font-size:13.5px;font-weight:600;color:#0095f6}
 .iglb{position:fixed;inset:0;z-index:200;background:rgba(15,12,11,.92);display:none;align-items:center;justify-content:center}
 .iglb.on{display:flex}
 .iglb .box{width:min(400px,92vw);height:min(720px,82vh);background:#fff;border-radius:14px;overflow:hidden}
@@ -208,7 +223,7 @@ footer{background:#141110;color:#9b908b;font-size:13px;padding:30px 0;text-align
 .iglb .x{top:16px;right:16px}.iglb .pv{left:max(12px,calc(50% - 270px))}.iglb .nx{right:max(12px,calc(50% - 270px))}
 .iglb .nv{top:50%;transform:translateY(-50%)}
 .iglb .open{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);color:#fff;font-size:13px;opacity:.8;text-decoration:underline}
-@media(max-width:600px){.igcard{padding:18px}.ighead{flex-wrap:wrap;gap:14px}.igav{width:70px;height:70px}.igfollow{margin-left:0;width:100%;text-align:center}.igtabs{margin:18px -18px 0}.iggrid{margin:10px -18px -18px}.iglb .nv{top:auto;bottom:50px;transform:none}.iglb .open{bottom:62px}}
+@media(max-width:600px){.phone{border-width:7px;border-radius:30px}.iglb .nv{top:auto;bottom:50px;transform:none}.iglb .open{bottom:62px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O procedimento dói?", "acceptedAnswer": {"@type": "Answer", "text": "O incômodo é mínimo. Usamos anestésico tópico e, quando indicado, injetável, além de vibração e gelo antes da aplicação para deixar tudo mais confortável."}}, {"@type": "Question", "name": "Vou ficar com cara de artificial?", "acceptedAnswer": {"@type": "Answer", "text": "Não. O foco do trabalho da Dra. Aline é o resultado natural: você mais descansada e rejuvenescida, sem que as pessoas saibam o que você fez."}}, {"@type": "Question", "name": "A avaliação é cobrada?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, para pacientes novas. E se você decidir fazer o procedimento no mesmo dia, o valor da avaliação é abatido."}}, {"@type": "Question", "name": "Quanto tempo leva?", "acceptedAnswer": {"@type": "Answer", "text": "A avaliação dura de 30 a 40 minutos e, na maioria das vezes, já dá para começar o tratamento no mesmo dia."}}, {"@type": "Question", "name": "Não sei por onde começar. O que eu faço?", "acceptedAnswer": {"@type": "Answer", "text": "É exatamente para isso que serve a avaliação. Você conta o que te incomoda e a Dra. Aline indica só o que faz sentido para o seu rosto."}}, {"@type": "Question", "name": "Quais as formas de pagamento?", "acceptedAnswer": {"@type": "Answer", "text": "Pix, débito, crédito, parcelado, dinheiro e link de pagamento."}}, {"@type": "Question", "name": "Onde fazer Botox bem avaliado em Águas Claras, Brasília?", "acceptedAnswer": {"@type": "Answer", "text": "No consultório da Dra. Aline Mota (CRBM 10572-DF), no Edifício E-Business, em Águas Claras, com nota 5,0 no Google. São 10 anos de estética avançada e foco em Botox com resultado natural, que suaviza as rugas sem tirar a sua expressão."}}, {"@type": "Question", "name": "Botox no rosto: quanto tempo dura e quando aparece o resultado?", "acceptedAnswer": {"@type": "Answer", "text": "O efeito começa a aparecer nos primeiros dias e fica completo em cerca de 15 dias, quando a Dra. Aline faz o retorno para ajuste fino. A duração varia de pessoa para pessoa, e ela explica na avaliação quando vale repetir."}}, {"@type": "Question", "name": "Qual o valor do Botox e do preenchimento em Brasília?", "acceptedAnswer": {"@type": "Answer", "text": "O valor depende das áreas tratadas e da quantidade de produto, por isso é definido na avaliação individual. Para pacientes novas, a avaliação é cobrada e o valor é abatido se o procedimento for feito no mesmo dia. A equipe passa os valores pelo WhatsApp."}}, {"@type": "Question", "name": "Bioestimulador de colágeno no rosto: como funciona?", "acceptedAnswer": {"@type": "Answer", "text": "O bioestimulador estimula o próprio corpo a produzir colágeno, melhorando firmeza, flacidez e qualidade da pele de forma gradual e natural. O resultado dura de 18 a 24 meses, com renovação recomendada a cada 12 meses, e o protocolo é montado na avaliação."}}, {"@type": "Question", "name": "Preenchimento labial dói? Quanto tempo dura?", "acceptedAnswer": {"@type": "Answer", "text": "O incômodo é mínimo: são usados anestésico tópico e injetável, vibração e gelo. A Dra. Aline trabalha com ácido hialurônico na medida certa, sem exagero, e o retorno é feito em 20 dias. A duração varia de acordo com cada organismo e é explicada na avaliação."}}, {"@type": "Question", "name": "Onde fazer preenchimento labial perto de mim em Águas Claras?", "acceptedAnswer": {"@type": "Answer", "text": "A Dra. Aline Mota atende em Águas Claras, no Edifício E-Business, sala 1901, ao lado da estação de metrô, com estacionamento rotativo. Ela recebe pacientes de Taguatinga, Vicente Pires, Guará, Sudoeste, Asa Sul, Asa Norte, Lago Sul e Lago Norte."}}, {"@type": "Question", "name": "Rinomodelação em Brasília é definitiva?", "acceptedAnswer": {"@type": "Answer", "text": "Não. A rinomodelação com ácido hialurônico corrige pequenas irregularidades e eleva a ponta do nariz sem cirurgia, mas o produto é absorvido pelo corpo com o tempo. É um procedimento rápido, com resultado natural, feito após avaliação com a Dra. Aline Mota."}}, {"@type": "Question", "name": "A Dra. Aline Mota tem experiência em rejuvenescimento facial?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. São 10 anos de estética avançada, com formação em anatomia em cadáver, rinomodelação, preenchimento labial avançado, bioestimuladores, Ellansé e rejuvenescimento de face e pescoço."}}]}</script>
 </head>
@@ -335,14 +350,16 @@ footer{background:#141110;color:#9b908b;font-size:13px;padding:30px 0;text-align
   <div class="wrap">
     <div class="eyebrow">No Instagram</div>
     <h2><span class="l">Acompanhe o dia a dia</span> <span class="l">no consultório.</span></h2>
-    <div class="igcard">
-      <div class="ighead">
-        <div class="igav"><img src="img/hero.jpg" alt="Dra. Aline Mota"></div>
-        <div class="igmeta"><b>dra_alinebiomedica</b><div class="st"><strong>416</strong> posts · <strong>7.426</strong> seguidores</div><p>Aline Santos Mota · Harmonização Facial<br>CRBM 10572 · Evidenciando sua beleza de forma natural</p></div>
-        <a class="igfollow" href="https://www.instagram.com/dra_alinebiomedica/" target="_blank" rel="noopener">Seguir</a>
-      </div>
-      <div class="igtabs">▶ Reels</div>
-      <div class="iggrid"><button data-id="DOZAYNokY6D" aria-label="Assistir: Preenchimento labial natural"><img loading="lazy" src="img/ig/DOZAYNokY6D.jpg" alt="Preenchimento labial natural"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button><button data-id="DV_w-6Qkadl" aria-label="Assistir: Bioestimulador de colágeno no rosto e pescoço"><img loading="lazy" src="img/ig/DV_w-6Qkadl.jpg" alt="Bioestimulador de colágeno no rosto e pescoço"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button><button data-id="DQHy397kWmp" aria-label="Assistir: Rinomodelação"><img loading="lazy" src="img/ig/DQHy397kWmp.jpg" alt="Rinomodelação"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button><button data-id="Da0qicXx7kw" aria-label="Assistir: Conheça o trabalho da Dra. Aline"><img loading="lazy" src="img/ig/Da0qicXx7kw.jpg" alt="Conheça o trabalho da Dra. Aline"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button><button data-id="DVgG4ONjWcj" aria-label="Assistir: Dra. Aline no consultório"><img loading="lazy" src="img/ig/DVgG4ONjWcj.jpg" alt="Dra. Aline no consultório"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button><button data-id="DfkOOLtq-tz" aria-label="Assistir: Um ano de consultório"><img loading="lazy" src="img/ig/DfkOOLtq-tz.jpg" alt="Um ano de consultório"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></div>
+    <div class="phone">
+      <div class="pbar"><span>dra_alinebiomedica <svg class="vbadge" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/></svg></span><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></div>
+      <div class="prow"><div class="pav"><img src="img/hero.jpg" alt="Dra. Aline Mota"></div>
+        <div class="pst"><div><b>416</b>posts</div><div><b>7.426</b>seguidores</div><div><b>1.667</b>seguindo</div></div></div>
+      <div class="pbio"><b>Aline Santos Mota | Harmonização Facial</b><span class="cat">Medicina e saúde</span><br>CRBM-10572<br>✨ Evidenciando sua beleza de forma natural<br>📲 Informações e agendamentos, acesse o link ⬇️<br><a href="#topo">alinebiomedica.com.br</a></div>
+      <div class="pbtn"><a class="f" href="https://www.instagram.com/dra_alinebiomedica/" target="_blank" rel="noopener">Seguir</a><a class="wpp" href="#">Mensagem</a></div>
+      <div class="phl"><a href="https://www.instagram.com/dra_alinebiomedica/" target="_blank" rel="noopener"><i><img loading="lazy" src="img/labios-1-depois.jpg" alt=""></i>Lips</a><a href="https://www.instagram.com/dra_alinebiomedica/" target="_blank" rel="noopener"><i><img loading="lazy" src="img/pele-depois.jpg" alt=""></i>Bioestimulador</a><a href="https://www.instagram.com/dra_alinebiomedica/" target="_blank" rel="noopener"><i><img loading="lazy" src="img/rino-depois.jpg" alt=""></i>Rino</a><a href="https://www.instagram.com/dra_alinebiomedica/" target="_blank" rel="noopener"><i><img loading="lazy" src="img/espaco-sala.jpg" alt=""></i>Consultório</a><a href="https://www.instagram.com/dra_alinebiomedica/" target="_blank" rel="noopener"><i><img loading="lazy" src="img/logo.png" alt=""></i>Feedback</a></div>
+      <div class="ptab"><div><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/></svg></div><div class="on"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M10 9l5 3-5 3z"/></svg></div><div><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="12" cy="10" r="3"/><path d="M7 19c1-3 9-3 10 0"/></svg></div></div>
+      <div class="iggrid"><button data-id="DOZAYNokY6D" aria-label="Assistir: Preenchimento labial natural"><img loading="lazy" src="img/ig/DOZAYNokY6D.jpg" alt="Preenchimento labial natural"><span class="v"><svg viewBox="0 0 24 24"><path d="M5 3l15 9-15 9z"/></svg>14,3 mil</span></button><button data-id="DV_w-6Qkadl" aria-label="Assistir: Bioestimulador no rosto e pescoço"><img loading="lazy" src="img/ig/DV_w-6Qkadl.jpg" alt="Bioestimulador no rosto e pescoço"><span class="v"><svg viewBox="0 0 24 24"><path d="M5 3l15 9-15 9z"/></svg>918</span></button><button data-id="DQHy397kWmp" aria-label="Assistir: Rinomodelação"><img loading="lazy" src="img/ig/DQHy397kWmp.jpg" alt="Rinomodelação"><span class="v"><svg viewBox="0 0 24 24"><path d="M5 3l15 9-15 9z"/></svg>1.650</span></button><button data-id="Da0qicXx7kw" aria-label="Assistir: Conheça o trabalho da Dra. Aline"><img loading="lazy" src="img/ig/Da0qicXx7kw.jpg" alt="Conheça o trabalho da Dra. Aline"><span class="v"><svg viewBox="0 0 24 24"><path d="M5 3l15 9-15 9z"/></svg>1.914</span></button><button data-id="DVgG4ONjWcj" aria-label="Assistir: Dra. Aline no consultório"><img loading="lazy" src="img/ig/DVgG4ONjWcj.jpg" alt="Dra. Aline no consultório"><span class="v"><svg viewBox="0 0 24 24"><path d="M5 3l15 9-15 9z"/></svg>2.134</span></button><button data-id="DfkOOLtq-tz" aria-label="Assistir: Um ano de consultório"><img loading="lazy" src="img/ig/DfkOOLtq-tz.jpg" alt="Um ano de consultório"><span class="v"><svg viewBox="0 0 24 24"><path d="M5 3l15 9-15 9z"/></svg>760</span></button></div>
+      <a class="pmore" href="https://www.instagram.com/dra_alinebiomedica/" target="_blank" rel="noopener">Ver mais no Instagram</a>
     </div>
   </div>
 </section>
@@ -405,7 +422,7 @@ document.querySelectorAll('.wpp').forEach(function(a){
 <script>
 {
 const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:0,rootMargin:'0px 0px 12% 0px'});
-document.querySelectorAll('.dores .q,section h2,section .lead,.card,.ba,.step,.sobre img,.sobre blockquote,.espaco .grid>div,.igcard,.faq details,.local .info,.local iframe,.cta .btn').forEach((el,i)=>{el.classList.add('reveal');el.style.transitionDelay=((i%3)*60)+'ms';io.observe(el)});
+document.querySelectorAll('.dores .q,section h2,section .lead,.card,.ba,.step,.sobre img,.sobre blockquote,.espaco .grid>div,.phone,.faq details,.local .info,.local iframe,.cta .btn').forEach((el,i)=>{el.classList.add('reveal');el.style.transitionDelay=((i%3)*60)+'ms';io.observe(el)});
 document.querySelectorAll('.ba').forEach(f=>{const c=f.querySelector('.cmp'),r=f.querySelector('input');r.addEventListener('input',()=>c.style.setProperty('--p',r.value+'%'))});
 const cio=new IntersectionObserver((es)=>{es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,to=+el.dataset.to,dur=2600,delay=Math.max(0,2600-performance.now());setTimeout(()=>{const t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/dur),v=1-Math.pow(1-k,3);el.textContent=Math.round(v*to);if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)},delay);cio.unobserve(el)})});
 document.querySelectorAll('.count').forEach(el=>{el.textContent='0';cio.observe(el)});
