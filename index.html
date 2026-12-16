@@ -133,7 +133,7 @@ footer{background:#141110;color:#9b908b;font-size:13px;padding:30px 0;text-align
 .hero .photo{overflow:hidden;border-radius:220px 220px 20px 20px}
 .hero .badge{animation:float 4s ease-in-out infinite;z-index:2}
 @keyframes float{50%{transform:translateY(-8px)}}
-.hero h1 em{background:linear-gradient(90deg,var(--peach-d),#E9A88F,var(--peach-d));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite}
+.hero h1 em{display:block;background:linear-gradient(90deg,var(--peach-d),#E9A88F,var(--peach-d));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite}
 @keyframes sh{to{background-position:200% center}}
 .marquee{overflow:hidden;margin-top:32px;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .marquee .track{display:flex;gap:18px;width:max-content;animation:mq 38s linear infinite}
@@ -181,7 +181,7 @@ footer{background:#141110;color:#9b908b;font-size:13px;padding:30px 0;text-align
   <div class="wrap">
     <div>
       <div class="eyebrow">Biomédica esteta · Águas Claras</div>
-      <h1><span class="l">Mais descansada,</span> <span class="l">mais você.</span> <em class="l">Nada artificial.</em></h1>
+      <h1><span class="l">Mais descansada,</span> <span class="l"><em>nada artificial.</em></span></h1>
       <p>Botox, bioestimulador de colágeno e preenchimento com resultado natural. Cada paciente passa por uma avaliação para receber só o que faz sentido para o seu rosto.</p>
       <a class="btn wpp" href="#" data-msg="Olá, Dra. Aline! Vim pelo site e gostaria de agendar uma avaliação.">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
@@ -203,7 +203,7 @@ footer{background:#141110;color:#9b908b;font-size:13px;padding:30px 0;text-align
 <section class="dores">
   <div class="wrap">
     <div class="eyebrow">O que elas contam na avaliação</div>
-    <h2><span class="l">Já pensou alguma</span> <span class="l">dessas frases?</span> <span class="l">Vamos conversar.</span></h2>
+    <h2><span class="l">Você se reconhece</span> <span class="l">nessas frases?</span></h2>
     <div class="grid"><div class="q">"Estou sentindo meu olhar triste."</div><div class="q">"Sinto que meu rosto está derretendo."</div><div class="q">"Não quero nada artificial."</div><div class="q">"Quero parecer descansada, sem saberem o que eu fiz."</div></div></div>
     </div>
   </div>
@@ -212,7 +212,7 @@ footer{background:#141110;color:#9b908b;font-size:13px;padding:30px 0;text-align
 <section class="trat" id="tratamentos">
   <div class="wrap">
     <div class="eyebrow">Tratamentos</div>
-    <h2><span class="l">Prevenção e</span> <span class="l">rejuvenescimento</span> <span class="l">no seu tempo.</span></h2>
+    <h2><span class="l">Rejuvenescer</span> <span class="l">no seu tempo.</span></h2>
     <p class="lead">Tratamento é construção: o plano é montado com você na avaliação e evolui com retornos acompanhados de perto.</p>
     <div class="grid">
       <div class="card"><div class="n">01</div><h3>Botox</h3><p>Suaviza rugas da testa, entre as sobrancelhas e pés de galinha, sem tirar a sua expressão. Retorno em 15 dias para ajuste fino.</p></div>
@@ -228,7 +228,7 @@ footer{background:#141110;color:#9b908b;font-size:13px;padding:30px 0;text-align
 <section class="ad" id="resultados">
   <div class="wrap">
     <div class="eyebrow">Resultados reais</div>
-    <h2><span class="l">Antes e depois</span> <span class="l">de pacientes reais.</span></h2>
+    <h2><span class="l">Resultados reais</span> <span class="l">de pacientes.</span></h2>
     <p class="lead">Mudanças que respeitam quem você é. Fotos publicadas com autorização das pacientes.</p>
     <p class="hint">Arraste para comparar o antes e o depois</p>
     <div class="grid"><figure class="ba "><div class="cmp" style="--p:50%"><img src="img/rejuvenescimento-depois.jpg" alt="Depois: Rejuvenescimento facial" loading="lazy"><img class="before" src="img/rejuvenescimento-antes.jpg" alt="Antes: Rejuvenescimento facial" loading="lazy"><span class="lb l">Antes</span><span class="lb r">Depois</span><i class="hd"></i><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois: Rejuvenescimento facial"></div><figcaption>Rejuvenescimento facial</figcaption></figure><figure class="ba "><div class="cmp" style="--p:50%"><img src="img/contorno-depois.jpg" alt="Depois: Contorno e definição do rosto" loading="lazy"><img class="before" src="img/contorno-antes.jpg" alt="Antes: Contorno e definição do rosto" loading="lazy"><span class="lb l">Antes</span><span class="lb r">Depois</span><i class="hd"></i><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois: Contorno e definição do rosto"></div><figcaption>Contorno e definição do rosto</figcaption></figure><figure class="ba "><div class="cmp" style="--p:50%"><img src="img/labios-1-depois.jpg" alt="Depois: Preenchimento labial" loading="lazy"><img class="before" src="img/labios-1-antes.jpg" alt="Antes: Preenchimento labial" loading="lazy"><span class="lb l">Antes</span><span class="lb r">Depois</span><i class="hd"></i><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois: Preenchimento labial"></div><figcaption>Preenchimento labial</figcaption></figure><figure class="ba "><div class="cmp" style="--p:50%"><img src="img/pele-depois.jpg" alt="Depois: Pele e contorno mandibular" loading="lazy"><img class="before" src="img/pele-antes.jpg" alt="Antes: Pele e contorno mandibular" loading="lazy"><span class="lb l">Antes</span><span class="lb r">Depois</span><i class="hd"></i><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois: Pele e contorno mandibular"></div><figcaption>Pele e contorno mandibular</figcaption></figure><figure class="ba "><div class="cmp" style="--p:50%"><img src="img/labios-2-depois.jpg" alt="Depois: Lábios com resultado natural" loading="lazy"><img class="before" src="img/labios-2-antes.jpg" alt="Antes: Lábios com resultado natural" loading="lazy"><span class="lb l">Antes</span><span class="lb r">Depois</span><i class="hd"></i><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois: Lábios com resultado natural"></div><figcaption>Lábios com resultado natural</figcaption></figure><figure class="ba wide"><div class="cmp" style="--p:50%"><img src="img/rino-depois.jpg" alt="Depois: Rinomodelação" loading="lazy"><img class="before" src="img/rino-antes.jpg" alt="Antes: Rinomodelação" loading="lazy"><span class="lb l">Antes</span><span class="lb r">Depois</span><i class="hd"></i><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois: Rinomodelação"></div><figcaption>Rinomodelação</figcaption></figure></div>
@@ -270,7 +270,7 @@ footer{background:#141110;color:#9b908b;font-size:13px;padding:30px 0;text-align
 <section class="espaco">
   <div class="wrap">
     <div class="eyebrow">O espaço</div>
-    <h2><span class="l">Um consultório pensado</span> <span class="l">para você relaxar.</span></h2>
+    <h2><span class="l">Um espaço feito</span> <span class="l">para você relaxar.</span></h2>
     <div class="grid">
       <div class="big"><img loading="lazy" src="img/espaco-recepcao.jpg" alt="Recepção do consultório da Dra. Aline Mota"></div>
       <div><img loading="lazy" src="img/espaco-sala.jpg" alt="Sala de procedimentos"></div>
@@ -312,7 +312,7 @@ footer{background:#141110;color:#9b908b;font-size:13px;padding:30px 0;text-align
 
 <section class="cta">
   <div class="wrap">
-    <h2><span class="l">Você merece se olhar</span> <span class="l">no espelho e se ver</span> <span class="l">mais descansada.</span></h2>
+    <h2><span class="l">Pronta para se ver</span> <span class="l">mais descansada?</span></h2>
     <p>Agende sua avaliação com a Dra. Aline Mota.</p>
     <a class="btn light wpp" href="#" data-msg="Olá, Dra. Aline! Vim pelo site e gostaria de agendar uma avaliação.">Quero agendar minha avaliação</a>
   </div>
