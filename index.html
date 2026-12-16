@@ -28,6 +28,8 @@ a{color:inherit;text-decoration:none}
 .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
 h1,h2,h3{font-family:"Cormorant Garamond",serif;font-weight:600;line-height:1.1;text-wrap:balance}
 p,blockquote,.q{text-wrap:pretty}
+h1 .l,h2 .l{display:block}
+@media(max-width:600px){h2{font-size:34px}.hero h1{font-size:44px}.eyebrow{letter-spacing:.14em;font-size:11px}}
 h2{font-size:clamp(32px,4.4vw,48px);margin-bottom:14px}
 .eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--peach-d);font-weight:600;margin-bottom:12px}
 .lead{color:var(--muted);font-size:16px;max-width:620px}
@@ -100,7 +102,7 @@ header .btn{padding:11px 20px;font-size:13px}
 .espaco{background:var(--sand)}
 .espaco .grid{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:14px;margin-top:36px}
 .espaco img{width:100%;height:100%;object-fit:cover;border-radius:16px}
-.espaco .big{grid-row:span 2}
+.espaco .big{grid-row:span 2}.espaco .grid>div img{width:100%;height:100%}
 @media(max-width:860px){.espaco .grid{grid-template-columns:1fr 1fr;grid-template-rows:200px 200px 200px}.espaco .big{grid-column:span 2;grid-row:auto}}
 /* faq */
 .faq .list{margin-top:34px;max-width:820px}
@@ -122,6 +124,42 @@ header .btn{padding:11px 20px;font-size:13px}
 footer{background:#141110;color:#9b908b;font-size:13px;padding:30px 0;text-align:center}
 .wpp-float{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
 .wpp-float svg{width:32px;height:32px;fill:#fff}
+
+/* motion */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.hero .photo img{animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.06)}}
+.hero .photo{overflow:hidden;border-radius:220px 220px 20px 20px}
+.hero .badge{animation:float 4s ease-in-out infinite;z-index:2}
+@keyframes float{50%{transform:translateY(-8px)}}
+.hero h1 em{background:linear-gradient(90deg,var(--peach-d),#E9A88F,var(--peach-d));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite}
+@keyframes sh{to{background-position:200% center}}
+.marquee{overflow:hidden;margin-top:32px;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee .track{display:flex;gap:18px;width:max-content;animation:mq 38s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.marquee .q{width:320px;flex:none}
+@keyframes mq{to{transform:translateX(calc(-50% - 9px))}}
+.ad .hint{font-size:13px;color:var(--peach-d);margin-top:14px;font-weight:500}
+.ba .cmp{position:relative;aspect-ratio:4/5;overflow:hidden;user-select:none;touch-action:pan-y}
+.ba.wide{grid-column:span 2}.ba.wide .cmp{aspect-ratio:2/1}
+.ba .cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .cmp .before{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.ba .hd{position:absolute;top:0;bottom:0;left:var(--p);width:2px;background:#fff;transform:translateX(-1px);pointer-events:none}
+.ba .hd::after{content:"‹ ›";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:42px;height:42px;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;font-size:18px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba .lb{position:absolute;top:12px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:rgba(30,27,26,.65);color:#fff;padding:5px 10px;border-radius:20px;pointer-events:none}
+.ba .lb.l{left:12px}.ba .lb.r{right:12px}
+@media(max-width:860px){.ba.wide{grid-column:span 2}}
+@media(max-width:520px){.ba.wide{grid-column:auto}.ba.wide .cmp{aspect-ratio:4/3}}
+.card{transition:transform .35s,box-shadow .35s,border-color .35s}
+.card:hover{border-color:var(--peach)}
+.espaco img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.espaco .grid>*{overflow:hidden;border-radius:16px}
+.espaco img:hover{transform:scale(1.06)}
+.mcta{display:none}
+@media(max-width:860px){.mcta{display:block;position:fixed;left:14px;right:84px;bottom:18px;z-index:59;background:var(--ink);color:#fff;text-align:center;padding:17px 12px;border-radius:40px;font-weight:500;font-size:15px;box-shadow:0 10px 26px rgba(0,0,0,.25);transform:translateY(120px);transition:transform .4s}.mcta.on{transform:none}footer{padding-bottom:100px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -142,15 +180,15 @@ footer{background:#141110;color:#9b908b;font-size:13px;padding:30px 0;text-align
 <section class="hero" id="topo">
   <div class="wrap">
     <div>
-      <div class="eyebrow">Biomédica esteta em Águas Claras · Brasília</div>
-      <h1>Mais descansada, mais você. <em>Nada artificial.</em></h1>
+      <div class="eyebrow">Biomédica esteta · Águas Claras</div>
+      <h1><span class="l">Mais descansada,</span> <span class="l">mais você.</span> <em class="l">Nada artificial.</em></h1>
       <p>Botox, bioestimulador de colágeno e preenchimento com resultado natural. Cada paciente passa por uma avaliação para receber só o que faz sentido para o seu rosto.</p>
       <a class="btn wpp" href="#" data-msg="Olá, Dra. Aline! Vim pelo site e gostaria de agendar uma avaliação.">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
         Agendar minha avaliação
       </a>
       <div class="meta">
-        <div><b>10 anos</b>em estética avançada</div>
+        <div><b><span class="count" data-to="10">10</span> anos</b>em estética avançada</div>
         <div><b>CRBM</b>10572-DF</div>
         <div><b>5,0 ★</b>no Google</div>
       </div>
@@ -164,13 +202,9 @@ footer{background:#141110;color:#9b908b;font-size:13px;padding:30px 0;text-align
 
 <section class="dores">
   <div class="wrap">
-    <div class="eyebrow">O que as pacientes contam na avaliação</div>
-    <h2>Se você já pensou alguma dessas frases, a&nbsp;gente precisa conversar.</h2>
-    <div class="grid">
-      <div class="q">"Estou sentindo meu olhar triste."</div>
-      <div class="q">"Sinto que meu rosto está derretendo."</div>
-      <div class="q">"Não quero nada artificial."</div>
-      <div class="q">"Quero parecer descansada, sem saberem o que eu fiz."</div>
+    <div class="eyebrow">O que elas contam na avaliação</div>
+    <h2><span class="l">Já pensou alguma</span> <span class="l">dessas frases?</span> <span class="l">Vamos conversar.</span></h2>
+    <div class="marquee"><div class="track"><div class="q">"Estou sentindo meu olhar triste."</div><div class="q">"Sinto que meu rosto está derretendo."</div><div class="q">"Não quero nada artificial."</div><div class="q">"Quero parecer descansada, sem saberem o que eu fiz."</div><div class="q" aria-hidden="true">"Estou sentindo meu olhar triste."</div><div class="q" aria-hidden="true">"Sinto que meu rosto está derretendo."</div><div class="q" aria-hidden="true">"Não quero nada artificial."</div><div class="q" aria-hidden="true">"Quero parecer descansada, sem saberem o que eu fiz."</div></div></div>
     </div>
   </div>
 </section>
@@ -178,7 +212,7 @@ footer{background:#141110;color:#9b908b;font-size:13px;padding:30px 0;text-align
 <section class="trat" id="tratamentos">
   <div class="wrap">
     <div class="eyebrow">Tratamentos</div>
-    <h2>Prevenção e rejuvenescimento, no seu tempo.</h2>
+    <h2><span class="l">Prevenção e</span> <span class="l">rejuvenescimento</span> <span class="l">no seu tempo.</span></h2>
     <p class="lead">Tratamento é construção: o plano é montado com você na avaliação e evolui com retornos acompanhados de perto.</p>
     <div class="grid">
       <div class="card"><div class="n">01</div><h3>Botox</h3><p>Suaviza rugas da testa, entre as sobrancelhas e pés de galinha, sem tirar a sua expressão. Retorno em 15 dias para ajuste fino.</p></div>
@@ -194,16 +228,10 @@ footer{background:#141110;color:#9b908b;font-size:13px;padding:30px 0;text-align
 <section class="ad" id="resultados">
   <div class="wrap">
     <div class="eyebrow">Resultados reais</div>
-    <h2>Antes e depois de pacientes da Dra. Aline.</h2>
+    <h2><span class="l">Antes e depois</span> <span class="l">de pacientes reais.</span></h2>
     <p class="lead">Mudanças que respeitam quem você é. Fotos publicadas com autorização das pacientes.</p>
-    <div class="grid">
-      <figure><img loading="lazy" src="img/ad-rejuvenescimento.jpg" alt="Antes e depois de rejuvenescimento facial"><figcaption>Rejuvenescimento facial</figcaption></figure>
-      <figure><img loading="lazy" src="img/ad-contorno.jpg" alt="Antes e depois de contorno facial"><figcaption>Contorno e definição do rosto</figcaption></figure>
-      <figure><img loading="lazy" src="img/ad-labios-1.jpg" alt="Antes e depois de preenchimento labial"><figcaption>Preenchimento labial</figcaption></figure>
-      <figure><img loading="lazy" src="img/ad-rino.jpg" alt="Antes e depois de rinomodelação"><figcaption>Rinomodelação</figcaption></figure>
-      <figure><img loading="lazy" src="img/ad-pele.jpg" alt="Antes e depois de tratamento de pele e contorno"><figcaption>Pele e contorno mandibular</figcaption></figure>
-      <figure><img loading="lazy" src="img/ad-labios-2.jpg" alt="Antes e depois de lábios naturais"><figcaption>Lábios com resultado natural</figcaption></figure>
-    </div>
+    <p class="hint">Arraste para comparar o antes e o depois</p>
+    <div class="grid"><figure class="ba "><div class="cmp" style="--p:50%"><img src="img/rejuvenescimento-depois.jpg" alt="Depois: Rejuvenescimento facial" loading="lazy"><img class="before" src="img/rejuvenescimento-antes.jpg" alt="Antes: Rejuvenescimento facial" loading="lazy"><span class="lb l">Antes</span><span class="lb r">Depois</span><i class="hd"></i><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois: Rejuvenescimento facial"></div><figcaption>Rejuvenescimento facial</figcaption></figure><figure class="ba "><div class="cmp" style="--p:50%"><img src="img/contorno-depois.jpg" alt="Depois: Contorno e definição do rosto" loading="lazy"><img class="before" src="img/contorno-antes.jpg" alt="Antes: Contorno e definição do rosto" loading="lazy"><span class="lb l">Antes</span><span class="lb r">Depois</span><i class="hd"></i><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois: Contorno e definição do rosto"></div><figcaption>Contorno e definição do rosto</figcaption></figure><figure class="ba "><div class="cmp" style="--p:50%"><img src="img/labios-1-depois.jpg" alt="Depois: Preenchimento labial" loading="lazy"><img class="before" src="img/labios-1-antes.jpg" alt="Antes: Preenchimento labial" loading="lazy"><span class="lb l">Antes</span><span class="lb r">Depois</span><i class="hd"></i><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois: Preenchimento labial"></div><figcaption>Preenchimento labial</figcaption></figure><figure class="ba "><div class="cmp" style="--p:50%"><img src="img/pele-depois.jpg" alt="Depois: Pele e contorno mandibular" loading="lazy"><img class="before" src="img/pele-antes.jpg" alt="Antes: Pele e contorno mandibular" loading="lazy"><span class="lb l">Antes</span><span class="lb r">Depois</span><i class="hd"></i><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois: Pele e contorno mandibular"></div><figcaption>Pele e contorno mandibular</figcaption></figure><figure class="ba "><div class="cmp" style="--p:50%"><img src="img/labios-2-depois.jpg" alt="Depois: Lábios com resultado natural" loading="lazy"><img class="before" src="img/labios-2-antes.jpg" alt="Antes: Lábios com resultado natural" loading="lazy"><span class="lb l">Antes</span><span class="lb r">Depois</span><i class="hd"></i><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois: Lábios com resultado natural"></div><figcaption>Lábios com resultado natural</figcaption></figure><figure class="ba wide"><div class="cmp" style="--p:50%"><img src="img/rino-depois.jpg" alt="Depois: Rinomodelação" loading="lazy"><img class="before" src="img/rino-antes.jpg" alt="Antes: Rinomodelação" loading="lazy"><span class="lb l">Antes</span><span class="lb r">Depois</span><i class="hd"></i><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois: Rinomodelação"></div><figcaption>Rinomodelação</figcaption></figure></div>
     <p class="note">Resultados podem variar de pessoa para pessoa. A indicação é feita sempre após avaliação individual.</p>
   </div>
 </section>
@@ -230,7 +258,7 @@ footer{background:#141110;color:#9b908b;font-size:13px;padding:30px 0;text-align
 <section class="como">
   <div class="wrap">
     <div class="eyebrow">Como funciona</div>
-    <h2>Do primeiro contato ao seu resultado.</h2>
+    <h2><span class="l">Do primeiro contato</span> <span class="l">ao seu resultado.</span></h2>
     <div class="steps">
       <div class="step"><div class="k">1</div><h3>Você chama no WhatsApp</h3><p>A Julia, assistente da Dra. Aline, responde rapidinho e encontra o melhor horário para você.</p></div>
       <div class="step"><div class="k">2</div><h3>Avaliação individual</h3><p>De 30 a 40 minutos com a Dra. Aline para entender o que te incomoda e montar o seu plano. Se você fechar no mesmo dia, o valor da avaliação é abatido.</p></div>
@@ -242,13 +270,13 @@ footer{background:#141110;color:#9b908b;font-size:13px;padding:30px 0;text-align
 <section class="espaco">
   <div class="wrap">
     <div class="eyebrow">O espaço</div>
-    <h2>Um consultório pensado para você relaxar.</h2>
+    <h2><span class="l">Um consultório pensado</span> <span class="l">para você relaxar.</span></h2>
     <div class="grid">
-      <img class="big" loading="lazy" src="img/espaco-recepcao.jpg" alt="Recepção do consultório da Dra. Aline Mota">
-      <img loading="lazy" src="img/espaco-sala.jpg" alt="Sala de procedimentos">
-      <img loading="lazy" src="img/espaco-lounge.jpg" alt="Lounge de espera">
-      <img loading="lazy" src="img/espaco-vista.jpg" alt="Vista do consultório em Águas Claras">
-      <img loading="lazy" src="img/aline-atendendo.jpg" alt="Dra. Aline durante atendimento">
+      <div class="big"><img loading="lazy" src="img/espaco-recepcao.jpg" alt="Recepção do consultório da Dra. Aline Mota"></div>
+      <div><img loading="lazy" src="img/espaco-sala.jpg" alt="Sala de procedimentos"></div>
+      <div><img loading="lazy" src="img/espaco-lounge.jpg" alt="Lounge de espera"></div>
+      <div><img loading="lazy" src="img/espaco-vista.jpg" alt="Vista do consultório em Águas Claras"></div>
+      <div><img loading="lazy" src="img/aline-atendendo.jpg" alt="Dra. Aline durante atendimento"></div>
     </div>
   </div>
 </section>
@@ -272,7 +300,7 @@ footer{background:#141110;color:#9b908b;font-size:13px;padding:30px 0;text-align
   <div class="wrap">
     <div class="info">
       <div class="eyebrow">Localização</div>
-      <h2>Em Águas Claras, ao lado do metrô.</h2>
+      <h2><span class="l">Em Águas Claras,</span> <span class="l">ao lado do metrô.</span></h2>
       <p><b>Endereço</b>Edifício E-Business, Av. Pau Brasil, Lote 06, Sala 1901, Águas Claras, Brasília - DF</p>
       <p><b>Como chegar</b>Ao lado da estação de metrô Águas Claras, com estacionamento rotativo na lateral do prédio.</p>
       <p><b>Horário</b>Terça a sexta, das 9h às 18h. Sábado, das 9h às 13h.</p>
@@ -284,7 +312,7 @@ footer{background:#141110;color:#9b908b;font-size:13px;padding:30px 0;text-align
 
 <section class="cta">
   <div class="wrap">
-    <h2>Você merece se olhar no espelho e se reconhecer, só que mais descansada.</h2>
+    <h2><span class="l">Você merece se olhar</span> <span class="l">no espelho e se ver</span> <span class="l">mais descansada.</span></h2>
     <p>Agende sua avaliação com a Dra. Aline Mota.</p>
     <a class="btn light wpp" href="#" data-msg="Olá, Dra. Aline! Vim pelo site e gostaria de agendar uma avaliação.">Quero agendar minha avaliação</a>
   </div>
@@ -295,6 +323,7 @@ footer{background:#141110;color:#9b908b;font-size:13px;padding:30px 0;text-align
   Instagram <a href="https://www.instagram.com/dra_alinebiomedica/" target="_blank" rel="noopener">@dra_alinebiomedica</a>
 </footer>
 
+<a class="mcta wpp" href="#" data-msg="Olá, Dra. Aline! Vim pelo site e gostaria de agendar uma avaliação.">Agendar minha avaliação</a>
 <a class="wpp-float wpp" href="#" aria-label="WhatsApp" data-msg="Olá, Dra. Aline! Vim pelo site e gostaria de agendar uma avaliação.">
   <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
 </a>
@@ -305,6 +334,18 @@ document.querySelectorAll('.wpp').forEach(function(a){
   a.href='https://wa.me/5561982038797?text='+encodeURIComponent(msg);
   a.target='_blank';a.rel='noopener';
 });
+</script>
+
+<script>
+{
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('section h2,section .lead,.card,.ba,.step,.sobre img,.sobre blockquote,.espaco .grid>div,.faq details,.local .info,.local iframe,.cta .btn').forEach((el,i)=>{el.classList.add('reveal');el.style.transitionDelay=((i%3)*90)+'ms';io.observe(el)});
+document.querySelectorAll('.ba').forEach(f=>{const c=f.querySelector('.cmp'),r=f.querySelector('input');r.addEventListener('input',()=>c.style.setProperty('--p',r.value+'%'))});
+const cio=new IntersectionObserver((es)=>{es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,to=+el.dataset.to;let n=0;const t=setInterval(()=>{n++;el.textContent=n;if(n>=to)clearInterval(t)},70);cio.unobserve(el)})});
+document.querySelectorAll('.count').forEach(el=>{el.textContent='0';cio.observe(el)});
+const m=document.querySelector('.mcta'),hero=document.querySelector('.hero');
+const mio=new IntersectionObserver(([e])=>m.classList.toggle('on',!e.isIntersecting));mio.observe(hero);
+}
 </script>
 </body>
 </html>
