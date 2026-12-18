@@ -19,5 +19,5 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://alinebiomedica.com.br/sitemap.xml
+Sitemap: https://site-aline-mota.vercel.app/sitemap.xml
 Disallow: /media/
