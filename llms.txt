@@ -11,10 +11,10 @@
 - Avaliação individual de 30 a 40 minutos. Valores são passados na avaliação ou pelo WhatsApp.
 
 ## Tratamentos
-- [Botox em Águas Claras](https://site-aline-mota.vercel.app/botox-aguas-claras): terço superior e Full Face, retorno em 15 dias.
-- [Bioestimulador de colágeno em Brasília](https://site-aline-mota.vercel.app/bioestimulador-de-colageno-brasilia): firmeza e qualidade de pele, resultado de 18 a 24 meses.
-- [Preenchimento labial em Águas Claras](https://site-aline-mota.vercel.app/preenchimento-labial-aguas-claras): ácido hialurônico, natural e gradual, retorno em 20 dias.
-- [Rinomodelação em Brasília](https://site-aline-mota.vercel.app/rinomodelacao-brasilia): sem cirurgia, não definitiva.
+- [Botox em Águas Claras](https://draalinemota.com.br/botox-aguas-claras): terço superior e Full Face, retorno em 15 dias.
+- [Bioestimulador de colágeno em Brasília](https://draalinemota.com.br/bioestimulador-de-colageno-brasilia): firmeza e qualidade de pele, resultado de 18 a 24 meses.
+- [Preenchimento labial em Águas Claras](https://draalinemota.com.br/preenchimento-labial-aguas-claras): ácido hialurônico, natural e gradual, retorno em 20 dias.
+- [Rinomodelação em Brasília](https://draalinemota.com.br/rinomodelacao-brasilia): sem cirurgia, não definitiva.
 
 ## Página principal
-- [Início](https://site-aline-mota.vercel.app/): sobre a Dra. Aline, resultados, como funciona, o espaço e dúvidas frequentes.
+- [Início](https://draalinemota.com.br/): sobre a Dra. Aline, resultados, como funciona, o espaço e dúvidas frequentes.

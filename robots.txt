@@ -19,5 +19,5 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://site-aline-mota.vercel.app/sitemap.xml
+Sitemap: https://draalinemota.com.br/sitemap.xml
 Disallow: /media/
